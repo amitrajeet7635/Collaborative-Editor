@@ -136,7 +136,7 @@ function App() {
               <polyline points="8 6 2 12 8 18"></polyline>
             </svg>
           </div>
-          <h1>CollabEditor</h1>
+          <h1>CollabWrite</h1>
         </div>
         
         {shouldConnect && (
